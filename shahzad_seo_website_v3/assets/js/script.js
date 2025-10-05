@@ -1,0 +1,1 @@
+document.getElementById('menuToggle')?.addEventListener('click',function(){document.body.classList.toggle('menu-open');});
